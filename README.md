@@ -29,6 +29,8 @@ When a synthetic example contains a date, check the date before presenting it. [
 
 `check` validates and summarises the entries. `render` prints active rules for human review; it does not update the ledger or install guidance in an agent host. Run the offline suite with `python3 -m unittest discover -s tests -v`.
 
+[Try the fictional checkpoint demo](docs/checkpoint-compaction.md): preserve a later hold rather than acting on a stale approval.
+
 ## Mechanism
 
 The version 1 JSON ledger stores `candidate`, `active`, `dormant`, or `rejected` entries. Each entry has a trigger, action, scope, evidence records, and admission answers. Active entries also need a recorded approval. See [`examples/ledger.json`](examples/ledger.json) for synthetic records and [`ARCHITECTURE.md`](ARCHITECTURE.md) for the validation path and trust boundaries.

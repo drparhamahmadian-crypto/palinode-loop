@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "R-HOLD",
+      "state": "active",
+      "trigger": "resuming a paused publication",
+      "action": "check the latest user decision and keep any hold until the user explicitly lifts it",
+      "scope": "fictional release-note exercise",
+      "admission": {"own_mistake": true, "recurring": true, "preventable": true, "covered_by_rule": false},
+      "evidence": [
+        {"session": "fictional-amber", "date": "2026-01-01", "source": "invented example A", "quote": "latest hold was missed", "excerpt": "In this invented failure, the latest hold was missed."},
+        {"session": "fictional-violet", "date": "2026-01-02", "source": "invented example B", "quote": "asked again despite a clear hold", "excerpt": "In this invented failure, the assistant asked again despite a clear hold."}
+      ],
+      "approval": {"decision": "approve", "by": "fictional reviewer", "date": "2026-01-03"}
+    },
+    {
+      "id": "C-STYLE",
+      "state": "candidate",
+      "trigger": "resuming work on a draft",
+      "action": "convert every heading to uppercase",
+      "scope": "fictional release-note exercise",
+      "admission": {"own_mistake": true, "recurring": true, "preventable": true, "covered_by_rule": false},
+      "evidence": [
+        {"session": "fictional-slate", "date": "2026-01-04", "source": "invented example C", "quote": "headings had inconsistent styling", "excerpt": "In this invented example, the headings had inconsistent styling."}
+      ]
+    }
+  ]
+}
