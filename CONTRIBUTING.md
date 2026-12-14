@@ -23,4 +23,4 @@ Tests and examples use fabricated records. A passing test suite shows only that 
 
 ## Review and release
 
-Keep changes focused and explain new validation boundaries or failure cases. Do not claim automatic learning, model-weight updates, or measured reliability gains. Provenance, attribution, and the final licence choice remain release prerequisites; do not add or imply an approved licence without resolving them.
+Keep changes focused and explain new validation boundaries or failure cases. Do not claim automatic learning, model-weight updates, or measured reliability gains. The project uses the [MIT License](LICENSE). Preserve existing notices and document the provenance, attribution, and separate licence terms of any third-party material in [THIRD_PARTY.md](THIRD_PARTY.md).

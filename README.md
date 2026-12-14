@@ -56,4 +56,4 @@ These results support studying feedback, retrieved procedures, and retained even
 - [`docs/evidence.md`](docs/evidence.md) — linked research and evidence limits.
 - [`SECURITY.md`](SECURITY.md) — local-use and data-handling guidance.
 
-This is a version 0.1.0 reference implementation, developed with AI assistance from an earlier lessons-workflow design. The example is synthetic. The proposed MIT licence and publication contents remain subject to final review; font licensing is recorded in [`THIRD_PARTY.md`](THIRD_PARTY.md).
+This is a version 0.1.0 reference implementation, developed with AI assistance from an earlier lessons-workflow design. The example is synthetic. Palinode Loop’s code and documentation are licensed under the [MIT License](LICENSE). The bundled Fraunces font retains its separate [SIL Open Font License 1.1](docs/assets/OFL.txt); see [third-party notices](THIRD_PARTY.md).
